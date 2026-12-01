@@ -5,7 +5,7 @@ ini menusukkan dua paku ke kayu dan langsung tahu kadar airnya — hasilnya
 tampil di LCD, dan kalau kadar air di atas 20%, buzzer berbunyi dan LED
 merah menyala supaya kayu basah tidak keburu dipotong.
 
-> 🎥 **Video demo (YouTube Shorts):** link menyusul setelah upload
+> 🎥 **Video demo (YouTube Shorts):** https://www.youtube.com/shorts/vZagYl3ArrY
 
 ## Cara kerja
 
