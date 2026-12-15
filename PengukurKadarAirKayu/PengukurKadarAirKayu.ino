@@ -1,3 +1,8 @@
+/*
+ * Video YouTube (Short): https://www.youtube.com/shorts/vZagYl3ArrY
+ * Channel: Sagalana — https://www.youtube.com/@sagalana8347
+ */
+
 // PengukurKadarAirKayu — Pengukur kadar air kayu dengan probe resistif
 // (ESP32 + dua paku elektroda + LCD I2C + buzzer + tombol kalibrasi)
 // ---------------------------------------------------------------------------
